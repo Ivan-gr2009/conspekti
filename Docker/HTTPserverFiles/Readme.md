@@ -39,4 +39,4 @@ docker run -d \
 ```shell
 curl http://localhost:8082/test.txt
 ```
-![2](/img/Code_ety5j2J8AA.png)
+![alt text](image.png)

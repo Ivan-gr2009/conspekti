@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90mm" height="50mm" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#F5F2EA"/>
+  <rect width="18" height="500" fill="#25483E"/>
+
+  <g fill="none" stroke="#25483E" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M650 180 L770 90 L870 165"/>
+    <path d="M685 155 V300 H835 V165"/>
+    <path d="M735 300 V220 H785 V300"/>
+    <path d="M700 190 H730 V220 H700 Z"/>
+  </g>
+
+  <path d="M650 320 H870" stroke="#C18B5A" stroke-width="5"/>
+
+  <text x="75" y="135" fill="#25483E"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="39" font-weight="700">
+    <tspan x="75" dy="0">Производство и строительство</tspan>
+    <tspan x="75" dy="55">домокомплектов</tspan>
+  </text>
+
+  <text x="77" y="260" fill="#A66F45"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="27" font-weight="500">
+    Остекление, дизайн интерьера
+  </text>
+
+  <line x1="77" y1="300" x2="430" y2="300" stroke="#D8D0C3" stroke-width="2"/>
+</svg>

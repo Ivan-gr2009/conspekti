@@ -11,6 +11,8 @@
 mkdir -p hello-world && touch hello-world/Dockerfile && cd hello-world
 ```
 
+![alt text](image.png)
+
 Содержимое файла `Dockerfile`
 ```dockerfile
 # Используем минимальный базовый образ Alpine Linux
@@ -23,6 +25,9 @@ CMD ["echo", "Привет, Docker! 🐳"]
 ```shell
 docker build -t hello-world .
 ```
+
+![alt text](image-1.png)
+
 > Флаг `-t` задает имя образа
 
 Создание и запуск контейнера:
@@ -30,8 +35,7 @@ docker build -t hello-world .
 docker run --rm hello-world
 ```
 
-![Скриншот из командной строки](/content/img/docker_hello_world.png)
+![alt text](Code_m6zoGjRuyV.png)
 
-**Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

@@ -18,6 +18,9 @@ my-website/
 cd .. && mkdir -p my-website && touch my-website/Dockerfile my-website/index.html && cd my-website
 ```
 
+![alt text](image.png)
+
+
 Файл `index.html`:
 
 или
@@ -49,6 +52,9 @@ EXPOSE 80
 ```shell
 docker build -t my-site .
 ```
+
+![alt text](image-1.png)
+
 > Флаг `-t` задает имя образа
 
 Создание и запуск контейнера:
